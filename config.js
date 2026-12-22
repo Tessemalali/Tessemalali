@@ -2,7 +2,7 @@
 window.PORTFOLIO = {
   name: "Tessema E. Mekonnen",
   email: "tessemamineo@yahoo.com",
-  github: "https://github.com/YOUR_USERNAME",
+  github: "https://github.com/Tessemalali",
   linkedin: "https://www.linkedin.com/in/YOUR_PROFILE/",
   resume: "https://docs.google.com/document/d/YOUR_DOCUMENT_ID/edit?usp=sharing",
   projects: [
