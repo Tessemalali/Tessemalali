@@ -3,7 +3,7 @@ window.PORTFOLIO = {
   name: "Tessema E. Mekonnen",
   email: "tessemamineo@yahoo.com",
   github: "https://github.com/Tessemalali",
-  linkedin: "https://www.linkedin.com/in/YOUR_PROFILE/",
+  linkedin: "linkedin.com/in/tessema-mekonnen-64b43b74",
   resume: "https://docs.google.com/document/d/YOUR_DOCUMENT_ID/edit?usp=sharing",
   projects: [
     { title: "Sales Performance Analysis", category: "BUSINESS INTELLIGENCE", description: "Analyzed sales trends and key performance indicators to identify growth opportunities and communicate actionable findings.", tools: ["SQL", "Power BI", "Excel"], repo: "https://github.com/YOUR_USERNAME/sales-analysis" },
