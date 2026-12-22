@@ -1,7 +1,7 @@
 // EDIT THIS FILE FIRST. Replace placeholders with your real public information.
 window.PORTFOLIO = {
-  name: "Your Name",
-  email: "hello@example.com",
+  name: "Tessema E. Mekonnen",
+  email: "tessemamineo@yahoo.com",
   github: "https://github.com/YOUR_USERNAME",
   linkedin: "https://www.linkedin.com/in/YOUR_PROFILE/",
   resume: "https://docs.google.com/document/d/YOUR_DOCUMENT_ID/edit?usp=sharing",
