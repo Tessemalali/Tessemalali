@@ -3,8 +3,8 @@ window.PORTFOLIO = {
   name: "Tessema E. Mekonnen",
   email: "tessemamineo@yahoo.com",
   github: "https://github.com/Tessemalali",
-  linkedin: "linkedin.com/in/tessema-mekonnen-64b43b74",
-  resume: "https://drive.google.com/file/d/1lFmoQEOLJrRxyvC1Brxy_YC6f1q-i1gA/view?usp=drive_link",
+  linkedin: "https://www.linkedin.com/in/linkedin.com/in/tessema-mekonnen-64b43b74/",
+  resume: "https://drive.google.com/file/d/14Qro7Zp5dBOkzOcRq_QVkoeIW5kMcZlu/view?usp=sharing",
   projects: [
     { title: "Sales Performance Analysis", category: "BUSINESS INTELLIGENCE", description: "Analyzed sales trends and key performance indicators to identify growth opportunities and communicate actionable findings.", tools: ["SQL", "Power BI", "Excel"], repo: "https://github.com/Tessemalali/supermarket-data-analytics-duckdb" },
     { title: "Python Data Cleaning Pipeline", category: "DATA ENGINEERING", description: "Designed a repeatable workflow to handle missing values, standardize fields, and validate datasets for downstream analysis.", tools: ["Python", "Pandas", "Jupyter"], repo: "https://github.com/Tessemalali/Python_data_analytics" },
